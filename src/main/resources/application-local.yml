@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:crm;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.kafka.KafkaAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+
+crm:
+  kafka:
+    enabled: false
+  cache:
+    enabled: false
+
+# Reduce logging noise for local runs
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO
+server:
+  port: 0

@@ -1,0 +1,38 @@
+# Build output
+target/
+build/
+out/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Maven / Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+hs_err_pid*
+replay_pid*
+
+# Logs
+logs/
+
+# H2 local database files
+*.h2.db
+*.mv.db
+*.trace.db
+*.lock.db
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Eclipse / VS Code extras
+.classpath
+.project
+.settings/
